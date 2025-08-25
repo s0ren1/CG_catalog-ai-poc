@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+src/ask.py
+src/generate_catalog.py
+src/index_repo.py
+src/cg_catalog_ai_poc.egg-info/PKG-INFO
+src/cg_catalog_ai_poc.egg-info/SOURCES.txt
+src/cg_catalog_ai_poc.egg-info/dependency_links.txt
+src/cg_catalog_ai_poc.egg-info/requires.txt
+src/cg_catalog_ai_poc.egg-info/top_level.txt
+src/index/embeddings.py
+src/index/vector_store.py
+src/ingest/chunker.py
+src/ingest/filters.py
+src/ingest/repo_reader.py

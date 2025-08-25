@@ -1,0 +1,29 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: express
+  description: Fast, unopinionated, minimalist web framework for Node.js.
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+    github.com/project-slug: expressjs/express
+    backstage.io/source-location: url:https://github.com/expressjs/express
+    npm/name: express
+  links:
+  - url: https://github.com/expressjs/express
+    title: Repository
+  title: Express.js
+  tags:
+  - language:javascript
+  - runtime:nodejs
+  - framework:express
+  - category:web-framework
+  - category:http
+  - category:npm-package
+  - category:server
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:default/owners
+  system: express-framework
+  dependsOn:
+  - Component:library:nodejs

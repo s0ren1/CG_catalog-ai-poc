@@ -1,0 +1,14 @@
+include:
+  - "**/*.yaml"
+  - "**/*.yml"
+  - "**/*.json"
+  - "**/*.md"
+  - "**/*.java"
+  - "**/*.ts"
+  - "**/*.py"
+exclude:
+  - "**/node_modules/**"
+  - "**/dist/**"
+  - "**/build/**"
+  - "**/.git/**"
+  - "**/*.min.*"

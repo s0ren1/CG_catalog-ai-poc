@@ -1,0 +1,23 @@
+[project]
+name = "cg_catalog_ai_poc"
+version = "0.1.0"
+description = "RAG POC for repo analysis"
+requires-python = ">=3.11"
+dependencies = [
+  "openai>=1.40.0",
+  "python-dotenv",
+  "pyyaml",
+  "numpy",
+  "tqdm",
+  "requests",
+  "gitpython",
+  "typing-extensions"
+
+]
+
+[tool.ruff]
+line-length = 100
+
+[tool.pyright]
+reportMissingImports = true
+pythonVersion = "3.11"

@@ -1,0 +1,37 @@
+apiVersion: backstage.io/v1alpha1
+kind: API
+metadata:
+  name: swagger-petstore-openapi-3-0
+  description: '# Swagger Petstore Sample'
+  links:
+  - url: https://github.com/swagger-api/swagger-petstore
+    title: Repository
+  annotations:
+    github.com/project-slug: swagger-api/swagger-petstore
+    backstage.io/source-location: url:https://github.com/swagger-api/swagger-petstore
+spec:
+  type: openapi
+  lifecycle: experimental
+  owner: group:default/owners
+  definition: https://petstore3.swagger.io/api/v3/openapi.json
+
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: swagger-petstore
+  description: '# Swagger Petstore Sample'
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+    github.com/project-slug: swagger-api/swagger-petstore
+    backstage.io/source-location: url:https://github.com/swagger-api/swagger-petstore
+    catalog.openapi.spec-path: src\main\resources\openapi.yaml
+  links:
+  - url: https://github.com/swagger-api/swagger-petstore
+    title: Repository
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:default/owners
+  providesApis:
+  - swagger-petstore-openapi-3-0

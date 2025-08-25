@@ -1,0 +1,4 @@
+max_file_bytes: 1000000   # 1 MB per file cap
+chunk_chars: 3500
+chunk_overlap: 400
+k: 8                      # top-k retrieval

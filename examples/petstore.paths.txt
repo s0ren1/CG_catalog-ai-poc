@@ -1,0 +1,3 @@
+POST /pet
+GET /pet/{petId}
+GET /pet/findByStatus

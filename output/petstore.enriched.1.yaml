@@ -1,0 +1,31 @@
+apiVersion: backstage.io/v1alpha1
+kind: API
+metadata:
+  name: swagger-petstore-openapi-3-0
+  description: Sample OpenAPI 3.0 Petstore used to demonstrate Swagger tooling and REST patterns. It exposes CRUD endpoints for pets, orders, and users.
+  links:
+  - url: https://github.com/swagger-api/swagger-petstore
+    title: Repository
+  annotations:
+    github.com/project-slug: swagger-api/swagger-petstore
+    backstage.io/source-location: url:https://github.com/swagger-api/swagger-petstore
+    backstage.io/techdocs-ref: dir:.
+  title: Swagger Petstore API
+  tags:
+  - category:api
+  - category:rest
+  - category:sample
+  - category:openapi-3
+  - language:java
+  - runtime:jvm
+  - framework:jetty
+  - framework:swagger-inflector
+spec:
+  type: openapi
+  lifecycle: experimental
+  owner: group:default/owners
+  definition: https://petstore3.swagger.io/api/v3/openapi.json
+  system: swagger-petstore
+  dependsOn:
+  - Component:library:openapi
+  - Component:library:java
