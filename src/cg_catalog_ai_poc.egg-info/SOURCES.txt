@@ -13,3 +13,4 @@ src/index/vector_store.py
 src/ingest/chunker.py
 src/ingest/filters.py
 src/ingest/repo_reader.py
+src/utils/ids.py

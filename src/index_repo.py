@@ -6,13 +6,14 @@ from tqdm import tqdm
 import yaml
 from git import Repo
 
+# Load .env as early as possible before other imports may use env vars
+load_dotenv()
+
 from src.utils.ids import workspace_paths
 from src.ingest.filters import load_globs, allow
 from src.ingest.chunker import chunk_text
 from src.index.embeddings import embed_texts
 from src.index.vector_store import VectorStore, Doc
-
-load_dotenv()
 
 p = argparse.ArgumentParser()
 p.add_argument("--source", required=True, help="Git URL or local path")

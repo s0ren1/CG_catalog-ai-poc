@@ -3,11 +3,13 @@ from dotenv import load_dotenv
 from openai import OpenAI
 from pathlib import Path
 import yaml
+
+# Load .env as early as possible
+load_dotenv()
+
 from src.utils.ids import workspace_paths
 from src.index.embeddings import embed_query
 from src.index.vector_store import VectorStore
-
-load_dotenv()
 
 pa = argparse.ArgumentParser()
 pa.add_argument("--q", required=True)

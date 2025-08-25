@@ -11,15 +11,15 @@ metadata:
   links:
   - url: https://github.com/expressjs/express
     title: Repository
-  title: Express.js
+  title: Express.js Web Framework
   tags:
   - language:javascript
   - runtime:nodejs
   - framework:express
   - category:web-framework
-  - category:http
-  - category:npm-package
-  - category:server
+  - category:http-server
+  - category:routing
+  - category:middleware
 spec:
   type: service
   lifecycle: experimental

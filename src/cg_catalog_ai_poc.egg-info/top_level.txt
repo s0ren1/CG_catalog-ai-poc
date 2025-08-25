@@ -3,3 +3,4 @@ generate_catalog
 index
 index_repo
 ingest
+utils
